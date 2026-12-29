@@ -121,7 +121,7 @@ body {
   max-width: 21em;
 }
 
-.about-copy p {
+.about-copy > p:not(.supporting-copy) {
   margin: 0;
   font-size: clamp(2.25rem, 5vw, 5.25rem);
   line-height: 0.98;
@@ -427,7 +427,7 @@ body {
     height: 110svh;
   }
 
-  .about-copy p {
+  .about-copy > p:not(.supporting-copy) {
     font-size: clamp(2.2rem, 11vw, 3.5rem);
   }
 
